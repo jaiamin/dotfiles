@@ -33,6 +33,7 @@ alias vim='nvim'
 alias ..='cd ..'
 alias ...='cd ../..'
 alias cm='chezmoi'
+alias ask='codex exec --skip-git-repo-check --sandbox read-only 2>/dev/null'
 
 # Removes duplicate PATH entries
 typeset -U path
