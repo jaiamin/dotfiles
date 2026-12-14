@@ -48,6 +48,8 @@ brew "zoxide"
 brew "zsh-autosuggestions"
 # Fish shell like syntax highlighting for zsh
 brew "zsh-syntax-highlighting"
+# Web browser with built-in AI assistant
+cask "aside"
 # OpenAI's official ChatGPT desktop app
 cask "chatgpt"
 # Anthropic's official Claude AI desktop app
@@ -60,8 +62,6 @@ cask "codex"
 cask "codexbar"
 # Tool to run Windows software
 cask "crossover"
-# Command-line agent for Cursor
-cask "cursor-cli"
 # Voice and text chat software
 cask "discord"
 # Assign keys, and then decorate and label them
@@ -70,12 +70,12 @@ cask "elgato-stream-deck"
 cask "ghostty"
 # Web browser
 cask "google-chrome"
-# AI teammates that work across your apps and tools
-cask "grok-bot"
+# AI assistant
+cask "hark"
+# Web browser
+cask "ladybird"
 # Minimal Stream Deck usage widgets powered by CodexBar
 cask "jaiamin/meter/meter"
-# GameStream client
-cask "moonlight"
 # Replacement for Docker Desktop
 cask "orbstack"
 # Move and resize windows using keyboard shortcuts or snap areas
